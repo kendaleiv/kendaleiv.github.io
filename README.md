@@ -52,6 +52,6 @@ GitHub Actions validates pull requests and deploys `main` to GitHub Pages using 
 
 ## Copyright / License
 
-Content: All content copyright &copy; Ken Dale 2026 under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
+Content: All content copyright &copy; Ken Dale 2027 under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
 
 Theme: [AstroPaper](https://github.com/satnaing/astro-paper) | MIT License | Copyright (c) 2023 Sat Naing
